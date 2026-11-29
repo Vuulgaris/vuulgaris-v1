@@ -420,18 +420,20 @@ This section is the summary; when the two disagree, the workbook wins.
 
 | | run of 5 | run of 50 |
 |---|---|---|
-| Parts + case, per unit | $195.93 | $187.28 |
-| **Landed cost per unit** (+ PCBs, assembly fees, shipping) | **$288.06** | **$215.78** |
-| Gross margin at a $599 direct price, before your time | 49% | 61% |
+| Parts + case, per unit | $217.69 | $209.04 |
+| **Landed cost per unit** (+ PCBs, assembly fees, shipping) | **$315.82** | **$241.54** |
+| Gross margin at a $599 direct price, before your time | 44% | 57% |
 
-The hand-fit parts are $141.58 of the $195.93. The big lines: Patch SM 65MB $39.99 (up from
+The hand-fit parts are $141.58 of the $217.69. The big lines: Patch SM 65MB $39.99 (up from
 $31.99; the 1MB variant has no SDRAM, which the sampler needs), four single VTL5C3 at $11.99
 ($47.96: no in-stock single found), DKM10E-12 $15.22, two V3205SD $15.30, the OLED $13.28.
 Six Bourns 3224W trimmers are $7.68 of the JLC-placed parts.
 
-The case is a 3D-printed tray: 298.4 x 137.9 x 29.6 mm, ~258 cm³ solid, ~197 g of PETG at
-60% fill, about $4.53 a unit with inserts. It does not fit a 256 x 256 bed at any angle;
-it needs 300 x 300. No service quote yet.
+The case is modelled in `hardware/case/` (README there): a printed tray 298.3 x 137.8 x
+29.6 mm, 251.9 cm³, every hole position generated from the boards. JLC3DP quoted it
+2026-11-29 at **$24.18 in 9600 resin, $26.29 with four fitted M3 inserts**, the same each at
+50; the costing uses the $26.29. Printing it in-house is ~$4.53 in PETG, but it needs a
+300 x 300 bed and ~10 hours a case.
 
 Stock is the real problem, not price. Read 2026-11-29:
 
@@ -447,9 +449,10 @@ Stock is the real problem, not price. Read 2026-11-29:
 Note: JLCPCB flags that microSD sockets need an assembly fixture for support during placement — not a trivial placement.
 
 ### Cost levers
-On the workbook's Cost levers sheet. In order: run size (5 to 50 saves ~$72 a unit), vactrol
-duals (Xvive VTL5C3/2, $14.39 in stock: ~$19 a unit, needs a footprint change), the faceplate
-X-ray fee if JLC charges it on the 16 X1SON TVS ($4–8 a unit), and the 1.54" display (~$6).
+On the workbook's Cost levers sheet. In order: run size (5 to 50 saves ~$74 a unit), printing
+the case in-house (~$22 a unit), vactrol duals (Xvive VTL5C3/2, $14.39 in stock: ~$19 a unit,
+needs a footprint change), the faceplate X-ray fee if JLC charges it on the 16 X1SON TVS
+($4–8 a unit), and the 1.54" display (~$6).
 
 ---
 
@@ -695,6 +698,9 @@ travel: **137.81mm** overall. Nothing on the main board changed.
 ---
 
 ### Enclosure TODO: counterbore the top wall at the four CV jacks
+
+**Modelled 2026-11-29** in `hardware/case/case.scad`, with J6 (the headphone jack, the same
+PJ-376, added after this was written) pocketed too. Not printed yet.
 
 **Decided 2026-08-18. Do this when the enclosure is built.** Pocket the **outside** face of the top wall from 6.0mm down to ~3.0mm at four spots, so the 3.5mm CV/gate jacks have enough thread proud of the wall to take a nut.
 

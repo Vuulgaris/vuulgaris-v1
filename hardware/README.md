@@ -5,6 +5,7 @@ faceplate/   Faceplate PCB: 4x capacitive pads + MSP430FR2675 on the back
 main/        Main PCB: Patch SM, microSD, OLED, encoder, stereo LPG
 gerbers/     Fab outputs, one dated subfolder per order
 bom/         vuulgaris-v1-bom.xlsx
+case/        printed tray: case.scad, positions generated from the boards (mkcase.py)
 ```
 
 ## Two boards, and why
