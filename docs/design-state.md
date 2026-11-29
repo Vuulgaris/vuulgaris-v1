@@ -411,49 +411,45 @@ Only ~8–10 pins cross from faceplate to main board:
 
 ---
 
-## 10. BOM so far
+## 10. BOM and unit cost
 
-Confirmed prices, qty 1:
+**The numbers live in `hardware/bom/vuulgaris-v1-bom.xlsx`**, repriced 2026-11-29 line by line
+against both fab BOMs: JLC's parts library for every LCSC number, JLC instant quotes for both
+bare boards, JLC's published PCBA fee schedule, and the sellers' own pages for the hand-fit parts.
+This section is the summary; when the two disagree, the workbook wins.
 
-| Part | Source | Price |
+| | run of 5 | run of 50 |
 |---|---|---|
-| Daisy Patch SM | Electrosmith direct | $31.99 |
-| MSP430FR2675TPTR | LCSC C2052972 | $4.49 |
-| 2.42" SSD1309 SPI | LCSC C5139768 | $12.22 |
-| microSD socket | LCSC C393941 | $0.06 |
-| **Subtotal** | | **$48.76** |
+| Parts + case, per unit | $195.93 | $187.28 |
+| **Landed cost per unit** (+ PCBs, assembly fees, shipping) | **$288.06** | **$215.78** |
+| Gross margin at a $599 direct price, before your time | 49% | 61% |
 
-Buy the Patch SM direct — resellers are ~$51.
+The hand-fit parts are $141.58 of the $195.93. The big lines: Patch SM 65MB $39.99 (up from
+$31.99; the 1MB variant has no SDRAM, which the sampler needs), four single VTL5C3 at $11.99
+($47.96: no in-stock single found), DKM10E-12 $15.22, two V3205SD $15.30, the OLED $13.28.
+Six Bourns 3224W trimmers are $7.68 of the JLC-placed parts.
 
-Estimated remainder (not verified):
-- 4× vactrols: $20–32 ← second-biggest line after the Patch SM
-- Op amps (LPG): $3–6
-- Discretes + passives: $14–24
-- 12 pots: $5–12 (revise upward if 12 panel pots is the final plan)
-- Encoder: <$1
-- Two switches (one 4P3T or rotary): $2–6
-- Jacks: $6–12
-- ESD (16× TVS + 16× resistors): $3
-- PCBs (4-layer faceplate + main), low qty: $20–50
-- Board-to-board connectors, power regulation: $4–7
+The case is a 3D-printed tray: 298.4 x 137.9 x 29.6 mm, ~258 cm³ solid, ~197 g of PETG at
+60% fill, about $4.53 a unit with inserts. It does not fit a 256 x 256 bed at any angle;
+it needs 300 x 300. No service quote yet.
 
-**Realistic total: $125–200 per unit at prototype quantity.** Enclosure not included (prior design was CNC walnut).
+Stock is the real problem, not price. Read 2026-11-29:
 
-### Stock warnings
-| Part | LCSC stock |
-|---|---|
-| MSP430FR2675TPTR (C2052972) | **10** — reels of 1000 available |
-| 2.42" SSD1309 SPI (C5139768) | **27** |
-| microSD socket (C393941) | 205,170 + 600k at 6–8 day lead |
-
-The first two are prototype quantities, not production quantities. LCSC-Reels is the production path on the MSP430 but is a real cash commitment.
+| Part | Stock | Per unit |
+|---|---|---|
+| MSP430FR2675TPTR (JLC C2052972) | **0**, pre-order (10 on 2026-09-29) | 1 |
+| Daisy Patch SM | **out of stock**, preorder | 1 |
+| PJ-603 1/4" jack (JLC C41409498) | **17**, 4 units' worth | 4 |
+| VTL5C3 single, V3205SD | **out of stock** at Small Bear, none at Thonk or Tayda | 4, 2 |
+| RT0603BRD072K2L, R24/R25 (C861295) | **not in JLC's stock** (LCSC has 63k) | 2 |
+| 2.42" SSD1309 (LCSC C5139768) | **14** (27 in Aug) | 1 |
 
 Note: JLCPCB flags that microSD sockets need an assembly fixture for support during placement — not a trivial placement.
 
 ### Cost levers
-1. Vactrols
-2. Display (1.54" saves ~$5)
-3. Enclosure (not in the list at all)
+On the workbook's Cost levers sheet. In order: run size (5 to 50 saves ~$72 a unit), vactrol
+duals (Xvive VTL5C3/2, $14.39 in stock: ~$19 a unit, needs a footprint change), the faceplate
+X-ray fee if JLC charges it on the 16 X1SON TVS ($4–8 a unit), and the 1.54" display (~$6).
 
 ---
 

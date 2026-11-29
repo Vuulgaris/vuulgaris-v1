@@ -176,14 +176,16 @@ open question where a bad answer costs a faceplate respin instead of a firmware 
 **Blocks:** any run beyond prototypes.
 **Status: OPEN, deferred by decision.** A cash question, not a technical one.
 
-| Part | LCSC stock |
+| Part | Stock, 2026-11-29 |
 |---|---|
-| MSP430FR2675TPTR (C2052972) | **10** |
-| 2.42" SSD1309 SPI (C5139768) | **27** |
+| MSP430FR2675TPTR (JLC C2052972) | **0**, pre-order only (10 on 2026-09-29) |
+| 2.42" SSD1309 SPI (LCSC C5139768) | **14** (27 in Aug) |
+| PJ-603 1/4" jack (JLC C41409498) | **17**: 4 units' worth |
+| Daisy Patch SM, VTL5C3 single, V3205SD | out of stock at every seller checked |
 
-Both are prototype quantities. LCSC-Reels (1000) is the production path on the MSP430 but is a
-real cash commitment. The display is a commodity format widely available outside LCSC, so
-second-source it.
+None of these covers a 50-unit run. LCSC-Reels (1000) is the production path on the MSP430 but
+is a real cash commitment. The display is a commodity format widely available outside LCSC, so
+second-source it. The full list is the Stock watch sheet in `hardware/bom/vuulgaris-v1-bom.xlsx`.
 
 ---
 
