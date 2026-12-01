@@ -421,8 +421,19 @@ This section is the summary; when the two disagree, the workbook wins.
 | | run of 5 | run of 50 |
 |---|---|---|
 | Parts + case, per unit | $217.69 | $209.04 |
-| **Landed cost per unit** (+ PCBs, assembly fees, shipping) | **$315.82** | **$241.54** |
-| Gross margin at a $599 direct price, before your time | 44% | 57% |
+| US import duties, per unit | $67.63 | $42.29 |
+| **Landed cost per unit** (+ PCBs, assembly fees, shipping, duties) | **$383.44** | **$283.83** |
+| Gross margin at a $599 direct price, before your time | 33% | 50% |
+
+**Duties, read 2026-11-30.** The IEEPA tariffs were struck down on 2026-02-20 and the
+Section 122 stopgap that replaced them expired 2026-07-24; what applies to China now is the
+old Section 301 (25% on PCBs and most components) plus the Section 301 forced-labor tariff
+(12.5% for China, since 2026-07-24). JLC pre-collects a flat rate at checkout for US orders
+(DDP): **35% on PCB and PCBA orders, 40% on 3D prints** (its "U.S. Tariff Policy FAQ",
+updated 2026-10-28), final in that band. That 35% lands on the whole JLC order, assembly fees
+and all, so it is $1,236 of the $2,115 on a run of 50. LCSC ships FCA/EXW, so its parcel's
+duty is paid at the door (37.5% assumed, plus a courier fee). The Patch SM, vactrols and BBDs
+are bought from US sellers, so no duty lands on you for them.
 
 The hand-fit parts are $141.58 of the $217.69. The big lines: Patch SM 65MB $39.99 (up from
 $31.99; the 1MB variant has no SDRAM, which the sampler needs), four single VTL5C3 at $11.99
@@ -449,7 +460,7 @@ Stock is the real problem, not price. Read 2026-11-29:
 Note: JLCPCB flags that microSD sockets need an assembly fixture for support during placement — not a trivial placement.
 
 ### Cost levers
-On the workbook's Cost levers sheet. In order: run size (5 to 50 saves ~$74 a unit), printing
+On the workbook's Cost levers sheet. In order: run size (5 to 50 saves ~$100 a unit), printing
 the case in-house (~$22 a unit), vactrol duals (Xvive VTL5C3/2, $14.39 in stock: ~$19 a unit,
 needs a footprint change), the faceplate X-ray fee if JLC charges it on the 16 X1SON TVS
 ($4–8 a unit), and the 1.54" display (~$6).

@@ -59,6 +59,8 @@ JLC3DP instant quote, 2026-11-29, 251.86 cm3:
 | FDM ABS, black | $78.32 |
 | MJF PA12 nylon, dyed black | $97.47 |
 
+Shipping to the US, JLC adds 40% duty on 3D prints at checkout: $26.29 lands at $36.81.
+
 9600 resin's heat deflection is 56C and it yellows in UV: indoor, away from a sunny window.
 
 In-house FDM: ~197g of PETG, ~$4.53 a case with inserts, ~10 hours. **It needs a 300 x 300

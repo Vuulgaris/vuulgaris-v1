@@ -106,9 +106,10 @@ rack; firmware ships via SD card instead.
 ## Cost
 
 Per [the BOM](hardware/bom/vuulgaris-v1-bom.xlsx), repriced against live listings and JLC
-quotes on 2026-11-29: **$316 a unit landed on a run of 5, $242 on a run of 50**, with
-PCBs, JLC assembly fees, shipping and a JLC3DP-printed case ($26.29, [hardware/case](hardware/case/))
-in. Parts and case alone are $218 and $209. Summary in design-state section 10.
+quotes on 2026-11-29: **$383 a unit landed on a run of 5, $284 on a run of 50**, with
+PCBs, JLC assembly fees, shipping, a JLC3DP-printed case ($26.29, [hardware/case](hardware/case/))
+and US import duties ($68 and $42 a unit: JLC charges 35% on the whole PCB/PCBA order) in.
+Parts and case alone are $218 and $209. Summary in design-state section 10.
 
 Stock is the bigger problem: the **MSP430FR2675 is pre-order only at JLC**, the **Patch SM is
 out of stock**, JLC has **17 PJ-603 jacks** (4 units' worth) and the **SSD1309 is down to 14**
